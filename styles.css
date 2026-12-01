@@ -1,0 +1,17 @@
+body {
+    background-color: #F4EBD0;
+}
+.top {
+    font-family: Verdana, trebuchet;
+    color: #264653;
+    border-radius: 0.5px
+}
+
+p {
+    font-family: Arial, Verdana;
+    color: #2A9D8F;
+}
+
+h1, h2, h3, h4, h5, h6 {
+   font-family: Verdana, trebuchet;
+}
