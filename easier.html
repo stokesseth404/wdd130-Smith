@@ -8,24 +8,75 @@
 
     <style>
 
+        p {
+            color: #2A9D8F;
+        }
+
+        h2 {
+            color: #264653;
+        }
+
+        h1 {
+            color: #F28C28;
+        }
+
+        h3, h4, h5, h6 {
+            color: #F28C28;
+        }
+
         #part1 {
             background-color: white;
+            border-radius: 20px;
+            padding: 1.5%;
+            margin: 2%;
         }
 
         #part2 {
             background-color: white;
+            border-radius: 20px;
+            padding: 1.5%;
+            margin: 2%;
         }
 
         #part3 {
             background-color: white;
+            border-radius: 20px;
+            padding: 1.5%;
+            margin: 2%;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 1%;
+        }
+
+        #div1 {
+            justify-self: center;
+        }
+
+        #div2 {
+            justify-self: center;
         }
 
         #part3 img {
-            width: 50%;
+            width: 80%;
+            height: auto;
+            border: solid, #264653, 10px;
+            justify-self: center;
         }
 
         #part4 {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            border-radius: 20px;
+            padding: 1.5%;
+            gap: 1%;
+            text-align: center;
+        }
+
+        #box_1, #box_2, #box_3 {
             background-color: white;
+            border-radius: 12%;
+            grid-row: 2/3;
         }
     </style>
 </head>
@@ -40,7 +91,7 @@
     </header>
 
     <div id="part1">
-        <h2>Objects that help us move</h2>
+        <h2 id="special_text">Objects that help us move</h2>
         <h1>Traffic Cones</h1>
         <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ad unde aspernatur nemo consectetur! Accusantium magni nostrum sapiente laudantium, ex doloremque labore voluptate modi! Cum, dicta. Consectetur, eveniet. Nostrum, consequuntur adipisci?</p>
     </div>
@@ -59,11 +110,15 @@
     </div>
 
     <div id="part3">
+        <div id="div1">
         <h2>How it Started</h2>
         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate illum aliquam accusantium sunt sapiente eveniet dignissimos, quos soluta ab earum enim libero modi veritatis facilis, dicta repellendus nihil? Libero, vero!</p>
+        </div>
 
+        <div id="div2">
         <h2>How it Works</h2>
         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure eaque nulla vel ducimus ea laudantium impedit architecto ab hic nemo, eius voluptatibus animi, repellat enim pariatur excepturi ipsam culpa exercitationem.</p>
+        </div>
 
         <img src="images/basic traffic cone.png" alt="">
     </div>
@@ -83,7 +138,7 @@
     </div>
 
     <footer>
-        <h2>What if it disappeared?</h2>
+        <h2 style="color: #F4EBD0;">What if it disappeared?</h2>
     </footer>
 </body>
 </html>
